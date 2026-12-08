@@ -12,7 +12,7 @@ app.use(cors())
 app.use("/api",authrouter)
 app.use("/api",urlrouter)
 console.log("AUTH ROUTER MOUNTED");
-connectDB()
+await connectDB()
 const PORT=process.env.PORT
 app.get("/test", (req, res) => {
   res.send("INDEX FILE WORKING");
