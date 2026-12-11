@@ -5,8 +5,7 @@ import Url from "../models/url.Schema.js";
 export const shortenUrl = async (req, res) => {
     const{originalUrl}= req.body
     try {
-        const shortUrl= `http://localhost:4000/api/${nanoid(8)}`
-        const newUrl= await Url.create({
+const shortUrl = `${import.meta.env.VITE_API_URL}/api/${nanoid(8)}`;        const newUrl= await Url.create({
             originalUrl,
             shortUrl,
             user:req.user._id
