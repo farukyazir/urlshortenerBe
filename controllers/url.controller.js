@@ -4,7 +4,7 @@ import Url from "../models/url.Schema.js";
 export const shortenUrl = async (req, res) => {
   const { originalUrl } = req.body;
   try {
-    const shortUrl = `${process.env.BACKEND_URL}/api/${nanoid(8)}`;
+    const shortUrl = `https://urlshortenerbe-v3a4.onrender.com/api/${nanoid(8)}`;
     const newUrl = await Url.create({
       originalUrl,
       shortUrl,
