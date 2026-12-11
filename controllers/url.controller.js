@@ -26,7 +26,7 @@ export const redirectUrl = async (req, res) => {
   const { code } = req.params;
   try {
     const url = await Url.findOneAndUpdate(
-      { shortUrl: `${process.env.BACKEND_URL}/api/${code}`},
+      { shortUrl: `https://urlshortenerbe-v3a4.onrender.com/api/${code}` },
       {
         $inc: { clicks: 1 },
         $push: {
